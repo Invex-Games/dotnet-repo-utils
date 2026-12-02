@@ -37,7 +37,7 @@ The repository uses the following branch strategy with GitVersion:
 
 ## Version Format
 
-- **Assembly informational version:** `{Major}.{Minor}.{Patch}{PreReleaseTagWithDash}`
+- **Assembly informational version:** `{Major}.{Minor}.{Patch}{PreReleaseLabelWithDash}`
   - Example: `2.1.0-rc.1`
 - **Assembly file version:** `{Major}.{Minor}.{Patch}.{WeightedPreReleaseNumber}`
   - Example: `2.1.0.4001`
