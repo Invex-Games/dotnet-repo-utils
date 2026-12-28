@@ -7,16 +7,16 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Invex.Atom.Module.GitHubWorkflows" Version="6.0.0" />
-    <PackageReference Include="Invex.Atom.Module.GitVersion" Version="6.0.0" />
+    <PackageReference Include="Invex.Atom.Module.GitHubWorkflows" Version="6.1.0" />
+    <PackageReference Include="Invex.Atom.Module.GitVersion" Version="6.1.0" />
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Roslynator.Analyzers" Version="5.1.0">
+    <PackageReference Include="Roslynator.Analyzers" Version="5.1.1">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="Roslynator.Formatting.Analyzers" Version="5.1.0">
+    <PackageReference Include="Roslynator.Formatting.Analyzers" Version="5.1.1">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
